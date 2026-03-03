@@ -1,0 +1,8 @@
+Don't use JavaScript
+Even if you know how to use JavaScript, we're only instructed to use HTML and CSS.
+Even if it's tempting, DO NOT.
+
+Also, we don't have the official ACSS logo yet, so i'm using a placeholder based on the ones
+on our ID laces.
+
+Font Used by Temporary ACSS Logo: Pixellari
